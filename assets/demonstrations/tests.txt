@@ -1,0 +1,3 @@
+PASS: 31 baseline/regression assertions
+PASS: supertype Comparable and 3 explicit null contracts
+PASS: 5 console regression scenarios

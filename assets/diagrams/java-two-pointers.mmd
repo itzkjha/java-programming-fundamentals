@@ -1,0 +1,15 @@
+flowchart TB
+    subgraph Initial["Iteration 0"]
+        direction LR
+        A["1: slow + fast"] --> B["2"] --> C["3"] --> D["4"] --> E["5"]
+    end
+    subgraph First["Iteration 1"]
+        direction LR
+        F["1"] --> G["2: slow"] --> H["3: fast"] --> I["4"] --> K["5"]
+    end
+    subgraph Second["Iteration 2; stop"]
+        direction LR
+        L["1"] --> M["2"] --> N["3: slow / result"] --> O["4"] --> P["5: fast"]
+    end
+    Initial ~~~ First
+    First ~~~ Second

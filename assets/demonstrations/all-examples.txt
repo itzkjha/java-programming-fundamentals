@@ -1,0 +1,23 @@
+$ java -cp build Exercise1_PalindromeRecursion
+"radar" is a palindrome.
+"ere" is a palindrome.
+"hello" is NOT a palindrome.
+"level" is a palindrome.
+"world" is NOT a palindrome.
+"racecar" is a palindrome.
+
+$ java -cp build Exercise4_WordFrequency
+Enter a line of text: 
+Word Frequencies:
+-----------------
+blue            : 1
+red             : 2
+
+$ java -cp build MaximumDemo
+Maximum of 3, 4, 5 is 5
+Maximum of 6.6, 8.8, 7.7 is 8.8
+Maximum of pear, apple, orange is pear
+
+$ java -cp build MiddleOfList
+Middle node (odd length 5): 3
+Middle node (even length 4): 3

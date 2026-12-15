@@ -1,0 +1,2 @@
+Middle node (odd length 5): 3
+Middle node (even length 4): 3
