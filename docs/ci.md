@@ -1,12 +1,14 @@
-# Continuous integration status
+# Continuous integration
 
-[Workflow source](../.github/workflows/verify.yml). This is prepared configuration, not a hosted pass. No badge implies success.
+[Workflow source](../.github/workflows/verify.yml) · [Verified hosted run](https://github.com/itzkjha/java-programming-fundamentals/actions/runs/49538276690)
 
-## Actual job
+The initial hosted Verify run passed on December 15, 2026 for commit `ced5b1a68e3328ea84d2b6242f01e3c0c30d21b9`. Warning-free compilation passed. Hosted logs report 31 assertions, the supertype/three-null-contract checks and five console scenarios; the script also completed all four focused modes.
 
-Temurin Java 25 and Python 3.12 are installed. ./test.sh compiles with -Xlint:all -Werror and runs the normal/focused/generic/console checks.
+## Configured job
 
-The job uses ubuntu-24.04, a 20-minute timeout, contents: read, push/pull_request/workflow_dispatch triggers and checkout with persist-credentials: false. No deployment, signing secret or publication step exists. Python 3.12/Ubuntu execution is configured, not locally proven by the macOS Python 3.9.6 results.
+`./test.sh` with Temurin Java 25 and Python 3.12.
+
+The workflow uses ubuntu-24.04, a 20-minute timeout, contents: read, push/pull_request/workflow_dispatch triggers and checkout with persist-credentials: false. It does not deploy or distribute release binaries and needs no repository secrets. Documentation updates can produce later runs; use the live Actions page for current status.
 
 ## Immutable action references
 
@@ -14,6 +16,5 @@ The job uses ubuntu-24.04, a 20-minute timeout, contents: read, push/pull_reques
 - actions/setup-java v6.3.0: `d1374f8ac74474200d16ef8ecee22c7ae7a51880` ([official release](https://github.com/actions/setup-java/releases/tag/v6.3.0)).
 - actions/setup-python v7.1.0: `6d4fd22b20465ccc0f7354476588e8df7c9ca0e0` ([official release](https://github.com/actions/setup-python/releases/tag/v7.1.0)).
 
-Pins were rechecked against official tag commits. Their definitions use Node 24, so a compatible current hosted runner is required; self-hosted runners need their own compatibility review. Local YAML/structural validation checks permissions, triggers, pin format and steps, but does not emulate GitHub or prove action internals. actionlint was unavailable. No remote workflow was created or triggered.
 
-[Hosted runner reference](https://docs.github.com/en/actions/reference/runners/github-hosted-runners) · [Ubuntu 24.04 image tools](https://github.com/actions/runner-images/blob/main/images/ubuntu/Ubuntu2404-Readme.md).
+The immutable references were verified against the official action repositories before publication. The actual hosted run established runner and tool compatibility for this execution; self-hosted runners require their own review.

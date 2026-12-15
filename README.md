@@ -1,5 +1,7 @@
 # Java Programming Fundamentals
 
+[![Verify](https://github.com/itzkjha/java-programming-fundamentals/actions/workflows/verify.yml/badge.svg)](https://github.com/itzkjha/java-programming-fundamentals/actions/workflows/verify.yml)
+
 **Java · Unicode-aware input · Generic contracts · Boundary testing**
 
 A curated collection by Krishna Jha showing four small algorithms with explicit contracts and meaningful edge cases, rather than separate repositories for individual exercises.
@@ -38,7 +40,7 @@ Middle node (even length 4): 3
 
 Latest local verification compiled with **-Xlint:all -Werror and no warnings**. Passed: **31 normal assertions; four focused regression modes; five console scenarios; generic-supertype verification; three explicit null-contract checks**. These categories are not combined into an invented distinct-test total.
 
-[Verification and commands](docs/verification.md) · [Prepared CI](docs/ci.md). GitHub Actions has not executed.
+[Verification and commands](docs/verification.md) · [Hosted CI](docs/ci.md). [Hosted CI passed](https://github.com/itzkjha/java-programming-fundamentals/actions/runs/49538276690).
 
 ## Boundaries
 
